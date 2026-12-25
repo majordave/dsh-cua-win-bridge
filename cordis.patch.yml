@@ -1,0 +1,8 @@
+# dsh-cua-win-bridge bundle patch
+# Override this row's config in your profile's cordis.patch.yml, for example:
+#   - id: cua-win-bridge
+#     config:
+#       installDir: 'C:\Users\you\dsh-cua-win'
+- insert:
+    - id: cua-win-bridge
+      name: dsh-cua-win-bridge
